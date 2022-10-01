@@ -1,0 +1,1 @@
+Aquí se desarrollará el sprint 0.

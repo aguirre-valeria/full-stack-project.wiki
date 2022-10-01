@@ -1,1 +1,1 @@
-Sábado 01-10 el Development team se reunió para definir temas relacionado a la definición de issues y tareas de los integrantes
+Sábado 01-10 el Development team se reunió para definir temas relacionado a la definición de issues y tareas de los integrantes para seguir con el proyecto.

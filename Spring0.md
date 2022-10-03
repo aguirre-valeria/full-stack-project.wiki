@@ -1,0 +1,1 @@
+Sábado 03-10 el Developer team se reunió para definir para definir material que subimos al GIT del proyecto.

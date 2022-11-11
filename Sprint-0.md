@@ -1,4 +1,4 @@
-## _Resumen de reuniones_
+# _Resumen de reuniones_
 
 **Reunión 01/10** El equipo de desarrollo se reunió para acordar la definición de issues y tareas que los integrantes deberán realizar, propuestas de ideas, organización de trabajo, intercambio de ideas, división de tareas, Organización de tiempos, diseño del proyecto, Estimación de próxima reunión.
 

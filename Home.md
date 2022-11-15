@@ -5,6 +5,7 @@ En esta wiki se verán reflejadas las reuniones realizadas por el equipo de desa
 
 Página educativa de programación donde el usuario podrá buscar, valorar, aportar y definir el curso o material de su elección.
 
+### Link Página Educando
 [Link Educando](https://aguirre-valeria.github.io/full-stack-project/front-end/index.html)
 
 
